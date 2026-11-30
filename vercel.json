@@ -1,3 +1,18 @@
 {
     "cleanUrls": true
 }
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "websites.web3kenya.co.ke"
+        }
+      ],
+      "destination": "https://www.web3kenya.co.ke/services/Custom_Web3_Design/customweb3design",
+      "permanent": false
+    }
+  ]
+}
